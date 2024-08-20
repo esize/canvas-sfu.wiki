@@ -3,7 +3,7 @@ Production Start
 
 These instructions will walk you through how to get a production-ready instance of [Instructure](http://www.instructure.com/)'s open source Canvas LMS running and serving your users. If you just want to play around with Canvas and get the simplest server running possible, please see the [[Quick Start]] page.
 
-If you need help installing Canvas or troubleshooting your installation, your best bet is to join the community mailing list or the IRC channel [(see the wiki)](https://github.com/instructure/canvas-lms/wiki) and ask specific questions there. It's likely that somebody else has already tackled the same problem.
+If you need help installing Canvas or troubleshooting your installation, your best bet is to join the community mailing list or the IRC channel [(see the wiki)](https://github.com/esize/canvas-sfu/wiki) and ask specific questions there. It's likely that somebody else has already tackled the same problem.
 
 Prerequisites
 -------------
@@ -73,7 +73,7 @@ You can install [Git](http://git-scm.com/) on Debian/Ubuntu by running
 
 Once you have a copy of Git installed on your system, getting the latest source for Canvas is as simple as checking out code from the repo, like so:
 
-    sysadmin@appserver:~$ git clone https://github.com/instructure/canvas-lms.git canvas
+    sysadmin@appserver:~$ git clone https://github.com/esize/canvas-sfu.git canvas
     sysadmin@appserver:~$ cd canvas
     sysadmin@appserver:~/canvas$ git branch --set-upstream stable origin/stable
 
@@ -406,7 +406,7 @@ After installing redis, start the server. There are multiple options for doing t
 
 To run it manually from a Homebrew installation, run the command: `redis-server /usr/local/etc/redis.conf`.
 
-Now we need to go back to your canvas-lms directory and edit the configuration. Inside the config folder, we're going to copy [cache_store.yml.example](https://github.com/instructure/canvas-lms/blob/stable/config/cache_store.yml.example) and edit it:
+Now we need to go back to your canvas-lms directory and edit the configuration. Inside the config folder, we're going to copy [cache_store.yml.example](https://github.com/esize/canvas-sfu/blob/stable/config/cache_store.yml.example) and edit it:
 
     sysadmin@appserver:/var/canvas$ sudo apt-get install redis-server
     sysadmin@appserver:/var/canvas$ cd /var/canvas/
@@ -426,7 +426,7 @@ production:
   # database: 0
 ```
 
-Then specify your redis instance information in `redis.yml`, by coping and editing [redis.yml.example](https://github.com/instructure/canvas-lms/blob/stable/config/redis.yml.example):
+Then specify your redis instance information in `redis.yml`, by coping and editing [redis.yml.example](https://github.com/esize/canvas-sfu/blob/stable/config/redis.yml.example):
 
     sysadmin@appserver:/var/canvas$ cd /var/canvas/
     sysadmin@appserver:/var/canvas$ cp config/redis.yml.example config/redis.yml
