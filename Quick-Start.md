@@ -4,8 +4,6 @@ Quick Start
 This page will explain how to get a working version of Canvas LMS running as quickly as possible. Note that you probably don't want to use these instructions
 for getting a production-ready system running; for that, please see [[Production Start]].
 
-If you need help installing Canvas or troubleshooting your installation, your best bet is to join the community mailing list or the IRC channel [(see the wiki)](https://github.com/instructure/canvas-lms/wiki) and ask specific questions there. It's likely that somebody else has already tackled the same problem.
-
 Prerequisites
 -------------
 
@@ -30,7 +28,7 @@ $ sudo apt-get install git-core
 Once you have a copy of Git installed on your system, getting the latest source for Canvas is as simple as checking out code from the repo, like so:
 
 ```
-~$ git clone https://github.com/instructure/canvas-lms.git canvas
+~$ git clone https://github.com/esize/canvas-sfu.git canvas
 ~$ cd canvas
 ~/canvas$ git checkout --track -b stable origin/stable
 ```
@@ -40,8 +38,8 @@ Using a Tarball or a Zip
 
 You can also download a tarball or zipfile.
   
-   * [Canvas Tarball](http://github.com/instructure/canvas-lms/tarball/stable)
-   * [Canvas Zip](http://github.com/instructure/canvas-lms/zipball/stable)
+   * [Canvas Tarball](http://github.com/esize/canvas-sfu/tarball/stable)
+   * [Canvas Zip](http://github.com/esize/canvas-sfu/zipball/stable)
 
 Application root
 --------------
