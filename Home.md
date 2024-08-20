@@ -55,7 +55,7 @@ $ sudo apt-get install git-core
 Once you have a copy of Git installed on your system, getting the latest source for Canvas is as simple as checking out code from the repo, like so:
 
 ```
-~$ git clone https://github.com/instructure/canvas-lms.git canvas
+~$ git clone https://github.com/esize/canvas-sfu.git canvas
 ~$ cd canvas
 ~/canvas$ git checkout --track -b stable origin/stable
 ```
@@ -64,5 +64,5 @@ Once you have a copy of Git installed on your system, getting the latest source 
 
 You can also download a tarball or zipfile.
   
-   * [Canvas Tarball](http://github.com/instructure/canvas-lms/tarball/stable)
-   * [Canvas Zip](http://github.com/instructure/canvas-lms/zipball/stable)
+   * [Canvas Tarball](http://github.com/esize/canvas-sfu/tarball/stable)
+   * [Canvas Zip](http://github.com/esize/canvas-sfu/zipball/stable)
